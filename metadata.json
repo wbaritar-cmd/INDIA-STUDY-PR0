@@ -1,0 +1,6 @@
+{
+  "name": "India Board Prep",
+  "description": "An AI powered board exam preparation app for Indian education boards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
